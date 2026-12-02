@@ -38,45 +38,9 @@
 
 ---
 
-## 📁 폴더 구성
-
-```
-📦 프로젝트 폴더
- ┣ 📜 unit_converter.py    # 메인 앱 코드
- ┣ 📜 requirements.txt     # 파이썬 라이브러리 목록
- ┗ 📜 README.md            # 프로그램 설명서 (이 파일)
-```
-
 **requirements.txt**
 ```text
 streamlit
-```
-
-> 💡 이 앱은 외부 API나 인증키를 쓰지 않아서 `.env`나 `secrets.toml` 파일이 필요 없습니다.
-
----
-
-## 💻 1. 내 컴퓨터에서 실행하기
-
-### ① 라이브러리 설치
-```bash
-pip install -r requirements.txt
-```
-
-### ② 앱 실행
-```bash
-streamlit run unit_converter.py
-```
-웹 브라우저가 자동으로 열리고 `http://localhost:8501` 에서 앱을 볼 수 있습니다.
-
----
-
-## ☁️ 2. Streamlit Cloud에 배포하기
-
-1. 이 프로젝트를 GitHub 저장소에 올립니다.
-2. [Streamlit Community Cloud](https://share.streamlit.io)에 GitHub 계정으로 로그인합니다.
-3. **Create app** → 저장소, 브랜치, 메인 파일(`unit_converter.py`)을 선택합니다.
-4. **Deploy** 버튼을 누르면 배포가 시작됩니다.
 
 ---
 
